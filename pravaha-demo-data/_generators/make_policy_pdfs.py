@@ -26,7 +26,7 @@ from common import (
 
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-OUT_DIR = os.path.join(ROOT, "policy-library")
+OUT_DIR = os.path.join(ROOT, "kb-insurancepolicykb")
 
 
 def _section(s, title, paragraphs):
